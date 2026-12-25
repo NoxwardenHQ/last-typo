@@ -1,0 +1,37 @@
+mage HUMAN eli5 804965 269 per M 334
+mage HUMAN yelp 349990 100 per M 286
+mage gpt_neox 92320 24 per M 260
+mage HUMAN cmv 674710 167 per M 248
+mage flan_t5_base 43362 9 per M 208
+mage opt_13b 172343 35 per M 203
+mage HUMAN wp 1625050 289 per M 178
+mage flan_t5_small 36436 6 per M 165
+mage flan_t5_large 44430 6 per M 135
+mage flan_t5_xl 44682 6 per M 134
+mage t0_3b 54237 7 per M 129
+mage flan_t5_xxl 75790 8 per M 106
+mage t0_11b 43381 4 per M 92
+mage opt_iml_30b 187657 14 per M 75
+mage gpt_j 362317 25 per M 69
+mage opt_2.7b 241649 15 per M 62
+mage opt_6.7b 227264 13 per M 57
+mage opt_30b 202730 11 per M 54
+mage opt_350m 276141 14 per M 51
+mage opt_iml_max_1.3b 180283 9 per M 50
+mage 13B 409853 18 per M 44
+mage bloom_7b 263460 11 per M 42
+mage 65B 369628 15 per M 41
+mage opt_125m 222685 9 per M 40
+mage opt_1.3b 273380 11 per M 40
+mage HUMAN roct 142183 5 per M 35
+mage 7B 441294 13 per M 29
+mage text-davinci-002 306684 9 per M 29
+mage HUMAN hswag 84899 2 per M 24
+mage text-davinci-003 305430 6 per M 20
+mage HUMAN sci_gen 419913 8 per M 19
+mage 30B 367860 7 per M 19
+mage gpt-3.5-trubo 384516 7 per M 18
+mage GLM130B 467952 8 per M 17
+mage HUMAN xsum 1225294 19 per M 16
+mage HUMAN tldr 198025 3 per M 15
+mage HUMAN squad 290056 2 per M 7

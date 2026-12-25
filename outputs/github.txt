@@ -1,0 +1,28 @@
+mean of 2016-21: 341.2 per M
+2016 words 1856723 templates dropped 7% errors 695 authors 28370 rate 374.3 +- 40.1 off +9.7% | new accounts 550 (19% of words) old 333
+2017 words 1907137 templates dropped 5% errors 676 authors 28813 rate 354.5 +- 31.0 off +3.9% | new accounts 546 (18% of words) old 314
+2018 words 1885031 templates dropped 6% errors 614 authors 28393 rate 325.7 +- 34.4 off -4.5% | new accounts 479 (16% of words) old 297
+2019 words 1888524 templates dropped 6% errors 673 authors 26866 rate 356.4 +- 45.4 off +4.5% | new accounts 412 (14% of words) old 347
+2020 words 1874317 templates dropped 6% errors 630 authors 27416 rate 336.1 +- 31.4 off -1.5% | new accounts 395 (15% of words) old 326
+2021 words 1859893 templates dropped 7% errors 558 authors 26590 rate 300.0 +- 35.0 off -12.1% | new accounts 384 (15% of words) old 285
+NORM PASS
+
+MAIN | flat norm new 467 old 317 | yearly drift new -38 old -4 per M
+2022 words 1826052 dropped 9% errors 575 authors 26100 rate 315 | by hand, flat norm 93% (83 to 104) | falling norm 103% (88 to 119) | new acc. 103% (77 to 129) (14% of words) old 91% (80 to 102)
+2023 words 1821530 dropped 9% errors 555 authors 24750 rate 305 | by hand, flat norm 91% (80 to 102) | falling norm 103% (84 to 121) | new acc. 95% (72 to 119) (12% of words) old 90% (78 to 102)
+2024 words 1805940 dropped 10% errors 537 authors 24556 rate 297 | by hand, flat norm 89% (79 to 99) | falling norm 103% (82 to 123) | new acc. 75% (54 to 96) (12% of words) old 91% (80 to 103)
+2025 words 1826944 dropped 9% errors 399 authors 21073 rate 218 | by hand, flat norm 65% (55 to 74) | falling norm 78% (59 to 97) | new acc. 49% (29 to 69) (13% of words) old 68% (58 to 78)
+2026 words 1929997 dropped 4% errors 71 authors 7169 rate 37 | by hand, flat norm 10% (7 to 14) | falling norm 12% (8 to 17) | new acc. 14% (3 to 25) (8% of words) old 10% (7 to 13)
+
+top ten ['occured', 'seperate', 'happend', 'alot', 'succesfully', 'usefull', 'enviroment', 'exemple', 'successfull', 'adress']
+
+WITHOUT TOP TEN | flat norm new 364 old 255 | yearly drift new -30 old -4 per M
+2022 words 1826052 dropped 9% errors 454 authors 26100 rate 249 | by hand, flat norm 92% (81 to 103) | falling norm 105% (88 to 123) | new acc. 109% (79 to 140) (14% of words) old 88% (76 to 100)
+2023 words 1821530 dropped 9% errors 463 authors 24750 rate 254 | by hand, flat norm 95% (83 to 107) | falling norm 111% (89 to 134) | new acc. 105% (77 to 133) (12% of words) old 93% (79 to 106)
+2024 words 1805940 dropped 10% errors 444 authors 24556 rate 246 | by hand, flat norm 92% (81 to 103) | falling norm 111% (86 to 137) | new acc. 79% (55 to 103) (12% of words) old 94% (82 to 107)
+2025 words 1826944 dropped 9% errors 335 authors 21073 rate 183 | by hand, flat norm 68% (57 to 78) | falling norm 86% (62 to 110) | new acc. 51% (27 to 74) (13% of words) old 72% (60 to 83)
+2026 words 1929997 dropped 4% errors 62 authors 7169 rate 32 | by hand, flat norm 11% (7 to 15) | falling norm 14% (8 to 20) | new acc. 16% (3 to 29) (8% of words) old 11% (7 to 14)
+
+kinds, before AI / 2022-25 n 3846 2066 p 0.381 double letter lost 23/22%; letter swapped for another 17/18%; other 5/5%; letter lost 24/25%; letter doubled 11/10%; neighbours swapped 12/12%; letter added 6/7%; joined 2/2%
+
+kinds, before AI / 2026 n 3846 71 p 0.139 double letter lost 23/27%; letter swapped for another 17/24%; letter lost 24/17%; letter doubled 11/4%; neighbours swapped 12/10%

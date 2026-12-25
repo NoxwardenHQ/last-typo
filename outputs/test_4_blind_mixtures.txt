@@ -1,0 +1,7 @@
+sealed sha256 62edb9e15b7c88252c3fdc6b3069ee0fdd4956d4580223a56978c8b7091585bd
+mean abs error 1.8 points, bias -0.6, worst 5.8, covered 50 of 50, mean half-width 7.6
+share 0.00-0.25 6 bias +0.5
+share 0.25-0.50 12 bias +0.4
+share 0.50-0.75 13 bias -1.5
+share 0.75-1.00 19 bias -1.0
+PASS

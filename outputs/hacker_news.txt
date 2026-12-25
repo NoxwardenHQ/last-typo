@@ -1,0 +1,40 @@
+
+ALL | norm 161.1 (se 4.2)
+2022 words 3237269 errors 526 rate 162.5 by hand 101% (89 to 113)
+2023 words 3213902 errors 494 rate 153.7 by hand 95% (84 to 107)
+2024 words 3237644 errors 528 rate 163.1 by hand 101% (87 to 115)
+2025 words 3203452 errors 444 rate 138.6 by hand 86% (75 to 97)
+2026 words 3219202 errors 526 rate 163.4 by hand 101% (89 to 114)
+
+AUTHORS SEEN 2016-2021 | norm 161.1 (se 4.2)
+2022 words 2484801 errors 398 rate 160.2 by hand 99% (86 to 113)
+2023 words 2166153 errors 293 rate 135.3 by hand 84% (71 to 97)
+2024 words 2061313 errors 312 rate 151.4 by hand 94% (76 to 112)
+2025 words 1872134 errors 234 rate 125.0 by hand 77% (64 to 90)
+2026 words 1698386 errors 236 rate 139.0 by hand 86% (71 to 101)
+
+norm all, OTHER AUTHORS | norm 161.1 (se 4.2)
+2022 words 752468 errors 128 rate 170.1 by hand 106% (84 to 128)
+2023 words 1047749 errors 201 rate 191.8 by hand 119% (99 to 140)
+2024 words 1176331 errors 216 rate 183.6 by hand 114% (95 to 134)
+2025 words 1331318 errors 210 rate 157.7 by hand 98% (81 to 115)
+2026 words 1520816 errors 290 rate 190.7 by hand 119% (100 to 137)
+
+top ten ['alot', 'seperate', 'targetted', 'targetting', 'millenia', 'goverment', 'thier', 'publically', 'occured', 'similiar']
+
+WITHOUT TOP TEN | norm 141.6 (se 3.9)
+2022 words 3237269 errors 460 rate 142.1 by hand 100% (88 to 113)
+2023 words 3213902 errors 435 rate 135.3 by hand 96% (83 to 108)
+2024 words 3237644 errors 459 rate 141.8 by hand 100% (86 to 114)
+2025 words 3203452 errors 382 rate 119.2 by hand 84% (72 to 95)
+2026 words 3219202 errors 458 rate 142.3 by hand 101% (88 to 113)
+joined                       2016-21 4.0%  2025-26 4.1%
+letter lost                  2016-21 25.4%  2025-26 26.1%
+letter added                 2016-21 8.1%  2025-26 7.9%
+other                        2016-21 8.5%  2025-26 8.7%
+letter swapped for another   2016-21 17.3%  2025-26 16.8%
+letter doubled               2016-21 9.2%  2025-26 7.8%
+double letter lost           2016-21 17.3%  2025-26 17.4%
+neighbours swapped           2016-21 10.3%  2025-26 11.1%
+chi2 2.2 df 7 p 0.945
+casual forms per M {2016: 19, 2017: 22, 2018: 21, 2019: 20, 2020: 21, 2021: 23, 2022: 27, 2023: 26, 2024: 27, 2025: 23, 2026: 33}

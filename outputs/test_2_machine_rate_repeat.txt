@@ -1,0 +1,10 @@
+parts 5 rows 41145
+models pooled: words 7362518 errors 23 rate 3.1 upper 4.7 per M
+people in the same chats: words 441890 errors 221 rate 500
+models 52 smallest p [('gemini-2.5-pro-preview-03-25', 52476, 1, 0.5681), ('llama-4-scout-17b-16e-instruct', 71065, 1, 0.6792), ('qwen3-30b-a3b', 154952, 2, 0.7084), ('gemini-2.5-flash-preview-04-17', 157563, 2, 0.717)] over limit by Holm []
+('human', 'en') kept 96.9% of 456100
+('model', 'en') kept 97.1% of 7584940
+('human', 'other') kept 1.2% of 106023
+('model', 'other') kept 2.7% of 1853714
+1 pooled upper<=16: True | 2 no model over: True | 3 English people >=95%: True (96.9) | 4 other languages <=10%: True (2.6)
+[('liquify', 3), ('aircrafts', 3), ('dieing', 2), ('adress', 2), ('strat', 1), ('bellweather', 1), ('choosen', 1), ('greif', 1), ('embargos', 1), ('pronomial', 1), ('surronded', 1), ('vermillion', 1), ('creedence', 1), ('apperance', 1), ('realy', 1), ('lefted', 1), ('propogation', 1)]

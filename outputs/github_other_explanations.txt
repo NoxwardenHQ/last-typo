@@ -1,0 +1,24 @@
+A. concentration of words by account
+2019 issues 34144 words/issue median 33 mean 55 top 10 accounts 6.3% top 100 11.0% | rate all 356 one issue per account 353 accounts with one issue only 355
+2021 issues 32780 words/issue median 34 mean 57 top 10 accounts 3.7% top 100 9.2% | rate all 300 one issue per account 301 accounts with one issue only 304
+2023 issues 31534 words/issue median 31 mean 58 top 10 accounts 6.8% top 100 12.9% | rate all 305 one issue per account 317 accounts with one issue only 333
+2024 issues 30616 words/issue median 33 mean 59 top 10 accounts 4.8% top 100 11.0% | rate all 297 one issue per account 303 accounts with one issue only 306
+2025 issues 28655 words/issue median 30 mean 64 top 10 accounts 6.8% top 100 14.6% | rate all 218 one issue per account 256 accounts with one issue only 271
+2026 issues 11628 words/issue median 90 mean 166 top 10 accounts 9.0% top 100 22.7% | rate all 37 one issue per account 54 accounts with one issue only 66
+B. by length
+norm    ['1-25: 489', '25-75: 388', '75-200: 327', '200-500: 257', '500-: 167']
+2022 ['408 (n58, 8% of words)', '368 (n194, 29% of words)', '314 (n227, 40% of words)', '266 (n79, 16% of words)', '123 (n17, 8% of words)'] expected by length 334 -> by hand 94%
+2023 ['288 (n41, 8% of words)', '388 (n186, 26% of words)', '362 (n258, 39% of words)', '186 (n51, 15% of words)', '89 (n19, 12% of words)'] expected by length 326 -> by hand 93%
+2024 ['386 (n51, 7% of words)', '369 (n176, 26% of words)', '317 (n228, 40% of words)', '210 (n62, 16% of words)', '110 (n20, 10% of words)'] expected by length 327 -> by hand 91%
+2025 ['281 (n36, 7% of words)', '333 (n134, 22% of words)', '223 (n151, 37% of words)', '194 (n68, 19% of words)', '37 (n10, 15% of words)'] expected by length 315 -> by hand 69%
+2026 ['401 (n11, 1% of words)', '236 (n28, 6% of words)', '56 (n26, 24% of words)', '8 (n5, 35% of words)', '2 (n1, 34% of words)'] expected by length 254 -> by hand 13%
+C. issues, not words: share by hand weighted by issue count
+2022 90%
+2023 83%
+2024 88%
+2025 69%
+2026 37%
+D. by quarter
+2024 {1: '296 (n125, words/issue 59, moments 108)', 2: '323 (n173, words/issue 59, moments 147)', 3: '269 (n123, words/issue 59, moments 117)', 4: '297 (n116, words/issue 58, moments 105)'}
+2025 {1: '209 (n103, words/issue 59, moments 125)', 2: '261 (n109, words/issue 61, moments 115)', 3: '202 (n105, words/issue 68, moments 126)', 4: '207 (n82, words/issue 69, moments 93)'}
+2026 {1: '86 (n21, words/issue 97, moments 36)', 2: '56 (n22, words/issue 127, moments 45)', 3: '19 (n16, words/issue 228, moments 52)', 4: '28 (n12, words/issue 193, moments 34)'}

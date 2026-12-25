@@ -1,0 +1,5 @@
+('base/other', 'continuation') 5101134 298 per M 58 in first 32 words 139
+('chat/instruct GPT', 'continuation') 415073 22 per M 53 in first 32 words 18
+('chat/instruct GPT', 'specified') 242903 0 per M 0 in first 32 words 0
+('chat/instruct GPT', 'topical') 338654 0 per M 0 in first 32 words 0
+continuations whose first 12 words equal a human text in this file: 20386 of 24226

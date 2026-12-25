@@ -1,0 +1,2 @@
+human words 6625521 errors 1761 per M 265.8
+chatgpt words 4607195 errors 16 per M 3.5

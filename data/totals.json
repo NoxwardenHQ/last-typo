@@ -1,0 +1,793 @@
+{
+ "machine": {
+  "first_file": {
+   "authors": 19577,
+   "words": 7518382,
+   "errors": 20,
+   "sum_n2": 8653157782,
+   "sum_ne": 19903,
+   "sum_e2": 24
+  },
+  "both_files": {
+   "authors": 39028,
+   "words": 14880900,
+   "errors": 43,
+   "sum_n2": 15380114152,
+   "sum_ne": 39207,
+   "sum_e2": 51
+  }
+ },
+ "hacker_news": {
+  "2016-2021": {
+   "all": {
+    "authors": 57780,
+    "words": 19388814,
+    "errors": 3124,
+    "sum_n2": 62347028952,
+    "sum_ne": 8275770,
+    "sum_e2": 7822
+   }
+  },
+  "2016": {
+   "all": {
+    "authors": 16535,
+    "words": 3217796,
+    "errors": 468,
+    "sum_n2": 3764586802,
+    "sum_ne": 443163,
+    "sum_e2": 704
+   }
+  },
+  "2017": {
+   "all": {
+    "authors": 17021,
+    "words": 3235014,
+    "errors": 542,
+    "sum_n2": 3273801900,
+    "sum_ne": 489590,
+    "sum_e2": 1104
+   }
+  },
+  "2018": {
+   "all": {
+    "authors": 17269,
+    "words": 3237383,
+    "errors": 557,
+    "sum_n2": 2987601681,
+    "sum_ne": 476496,
+    "sum_e2": 967
+   }
+  },
+  "2019": {
+   "all": {
+    "authors": 17190,
+    "words": 3247796,
+    "errors": 525,
+    "sum_n2": 3207359360,
+    "sum_ne": 403086,
+    "sum_e2": 845
+   }
+  },
+  "2020": {
+   "all": {
+    "authors": 17762,
+    "words": 3200720,
+    "errors": 508,
+    "sum_n2": 2754735884,
+    "sum_ne": 422972,
+    "sum_e2": 870
+   }
+  },
+  "2021": {
+   "all": {
+    "authors": 17875,
+    "words": 3250105,
+    "errors": 524,
+    "sum_n2": 2670849461,
+    "sum_ne": 416753,
+    "sum_e2": 880
+   }
+  },
+  "2022": {
+   "all": {
+    "authors": 17848,
+    "words": 3237269,
+    "errors": 526,
+    "sum_n2": 2621826291,
+    "sum_ne": 434120,
+    "sum_e2": 862
+   }
+  },
+  "2023": {
+   "all": {
+    "authors": 18665,
+    "words": 3213902,
+    "errors": 494,
+    "sum_n2": 2619086916,
+    "sum_ne": 418866,
+    "sum_e2": 810
+   }
+  },
+  "2024": {
+   "all": {
+    "authors": 18359,
+    "words": 3237644,
+    "errors": 528,
+    "sum_n2": 3045130638,
+    "sum_ne": 522739,
+    "sum_e2": 1240
+   }
+  },
+  "2025": {
+   "all": {
+    "authors": 18277,
+    "words": 3203452,
+    "errors": 444,
+    "sum_n2": 2842461206,
+    "sum_ne": 368483,
+    "sum_e2": 708
+   }
+  },
+  "2026": {
+   "all": {
+    "authors": 19283,
+    "words": 3219202,
+    "errors": 526,
+    "sum_n2": 2830861688,
+    "sum_ne": 390758,
+    "sum_e2": 886
+   }
+  }
+ },
+ "github_issues": {
+  "2016-2021": {
+   "all": {
+    "authors": 147014,
+    "words": 11271625,
+    "errors": 3846,
+    "sum_n2": 13516956231,
+    "sum_ne": 7255372,
+    "sum_e2": 10732
+   },
+   "new_accounts": {
+    "authors": 26728,
+    "words": 1818323,
+    "errors": 850,
+    "sum_n2": 1331088129,
+    "sum_ne": 232566,
+    "sum_e2": 1250
+   },
+   "old_accounts": {
+    "authors": 121457,
+    "words": 9453302,
+    "errors": 2996,
+    "sum_n2": 11960378324,
+    "sum_ne": 6976721,
+    "sum_e2": 9442
+   }
+  },
+  "2016": {
+   "all": {
+    "authors": 28370,
+    "words": 1856723,
+    "errors": 695,
+    "sum_n2": 2582616019,
+    "sum_ne": 1958378,
+    "sum_e2": 2549
+   },
+   "new_accounts": {
+    "authors": 5311,
+    "words": 351173,
+    "errors": 193,
+    "sum_n2": 227876109,
+    "sum_ne": 38266,
+    "sum_e2": 283
+   },
+   "old_accounts": {
+    "authors": 23131,
+    "words": 1505550,
+    "errors": 502,
+    "sum_n2": 2333984412,
+    "sum_ne": 1919195,
+    "sum_e2": 2266
+   }
+  },
+  "2017": {
+   "all": {
+    "authors": 28813,
+    "words": 1907137,
+    "errors": 676,
+    "sum_n2": 645494741,
+    "sum_ne": 111041,
+    "sum_e2": 910
+   },
+   "new_accounts": {
+    "authors": 4994,
+    "words": 334954,
+    "errors": 183,
+    "sum_n2": 149063424,
+    "sum_ne": 43807,
+    "sum_e2": 249
+   },
+   "old_accounts": {
+    "authors": 23879,
+    "words": 1572183,
+    "errors": 493,
+    "sum_n2": 495995337,
+    "sum_ne": 67011,
+    "sum_e2": 661
+   }
+  },
+  "2018": {
+   "all": {
+    "authors": 28393,
+    "words": 1885031,
+    "errors": 614,
+    "sum_n2": 581023337,
+    "sum_ne": 94108,
+    "sum_e2": 1096
+   },
+   "new_accounts": {
+    "authors": 4657,
+    "words": 298527,
+    "errors": 143,
+    "sum_n2": 83724285,
+    "sum_ne": 20230,
+    "sum_e2": 199
+   },
+   "old_accounts": {
+    "authors": 23784,
+    "words": 1586504,
+    "errors": 471,
+    "sum_n2": 485564970,
+    "sum_ne": 73836,
+    "sum_e2": 897
+   }
+  },
+  "2019": {
+   "all": {
+    "authors": 26866,
+    "words": 1888524,
+    "errors": 673,
+    "sum_n2": 4526339782,
+    "sum_ne": 3373420,
+    "sum_e2": 3745
+   },
+   "new_accounts": {
+    "authors": 3890,
+    "words": 271620,
+    "errors": 112,
+    "sum_n2": 243652822,
+    "sum_ne": 14321,
+    "sum_e2": 184
+   },
+   "old_accounts": {
+    "authors": 23012,
+    "words": 1616904,
+    "errors": 561,
+    "sum_n2": 4280307286,
+    "sum_ne": 3353556,
+    "sum_e2": 3561
+   }
+  },
+  "2020": {
+   "all": {
+    "authors": 27416,
+    "words": 1874317,
+    "errors": 630,
+    "sum_n2": 864831295,
+    "sum_ne": 202491,
+    "sum_e2": 938
+   },
+   "new_accounts": {
+    "authors": 4040,
+    "words": 283551,
+    "errors": 112,
+    "sum_n2": 200038639,
+    "sum_ne": 45131,
+    "sum_e2": 168
+   },
+   "old_accounts": {
+    "authors": 23401,
+    "words": 1590766,
+    "errors": 518,
+    "sum_n2": 664096668,
+    "sum_ne": 157222,
+    "sum_e2": 770
+   }
+  },
+  "2021": {
+   "all": {
+    "authors": 26590,
+    "words": 1859893,
+    "errors": 558,
+    "sum_n2": 1000898515,
+    "sum_ne": 96420,
+    "sum_e2": 1072
+   },
+   "new_accounts": {
+    "authors": 4160,
+    "words": 278498,
+    "errors": 107,
+    "sum_n2": 168580962,
+    "sum_ne": 21261,
+    "sum_e2": 137
+   },
+   "old_accounts": {
+    "authors": 22462,
+    "words": 1581395,
+    "errors": 451,
+    "sum_n2": 824800701,
+    "sum_ne": 75072,
+    "sum_e2": 935
+   }
+  },
+  "2022": {
+   "all": {
+    "authors": 26100,
+    "words": 1826052,
+    "errors": 575,
+    "sum_n2": 871955544,
+    "sum_ne": 103286,
+    "sum_e2": 849
+   },
+   "new_accounts": {
+    "authors": 3962,
+    "words": 251826,
+    "errors": 121,
+    "sum_n2": 80702758,
+    "sum_ne": 17047,
+    "sum_e2": 207
+   },
+   "old_accounts": {
+    "authors": 22166,
+    "words": 1574226,
+    "errors": 454,
+    "sum_n2": 741990232,
+    "sum_ne": 73851,
+    "sum_e2": 642
+   }
+  },
+  "2023": {
+   "all": {
+    "authors": 24750,
+    "words": 1821530,
+    "errors": 555,
+    "sum_n2": 3189390514,
+    "sum_ne": 152362,
+    "sum_e2": 799
+   },
+   "new_accounts": {
+    "authors": 3460,
+    "words": 221915,
+    "errors": 99,
+    "sum_n2": 85256491,
+    "sum_ne": 18290,
+    "sum_e2": 137
+   },
+   "old_accounts": {
+    "authors": 21312,
+    "words": 1599615,
+    "errors": 456,
+    "sum_n2": 3094003207,
+    "sum_ne": 129526,
+    "sum_e2": 660
+   }
+  },
+  "2024": {
+   "all": {
+    "authors": 24556,
+    "words": 1805940,
+    "errors": 537,
+    "sum_n2": 1231231746,
+    "sum_ne": 103768,
+    "sum_e2": 733
+   },
+   "new_accounts": {
+    "authors": 3144,
+    "words": 212766,
+    "errors": 75,
+    "sum_n2": 81278324,
+    "sum_ne": 15341,
+    "sum_e2": 101
+   },
+   "old_accounts": {
+    "authors": 21441,
+    "words": 1593174,
+    "errors": 462,
+    "sum_n2": 1136081784,
+    "sum_ne": 80519,
+    "sum_e2": 628
+   }
+  },
+  "2025": {
+   "all": {
+    "authors": 21073,
+    "words": 1826944,
+    "errors": 399,
+    "sum_n2": 3248737078,
+    "sum_ne": 100029,
+    "sum_e2": 601
+   },
+   "new_accounts": {
+    "authors": 2809,
+    "words": 243069,
+    "errors": 56,
+    "sum_n2": 371809937,
+    "sum_ne": 9907,
+    "sum_e2": 106
+   },
+   "old_accounts": {
+    "authors": 18283,
+    "words": 1583875,
+    "errors": 343,
+    "sum_n2": 2876775223,
+    "sum_ne": 90024,
+    "sum_e2": 495
+   }
+  },
+  "2026": {
+   "all": {
+    "authors": 7169,
+    "words": 1929997,
+    "errors": 71,
+    "sum_n2": 10301910005,
+    "sum_ne": 40810,
+    "sum_e2": 91
+   },
+   "new_accounts": {
+    "authors": 918,
+    "words": 163951,
+    "errors": 11,
+    "sum_n2": 142107815,
+    "sum_ne": 4735,
+    "sum_e2": 17
+   },
+   "old_accounts": {
+    "authors": 6257,
+    "words": 1766046,
+    "errors": 60,
+    "sum_n2": 10159549810,
+    "sum_ne": 36075,
+    "sum_e2": 74
+   }
+  }
+ },
+ "wikipedia_talk": {
+  "2016-2021": {
+   "all": {
+    "authors": 22168,
+    "words": 7596899,
+    "errors": 1748,
+    "sum_n2": 32203574695,
+    "sum_ne": 5706152,
+    "sum_e2": 6352
+   },
+   "article_talk": {
+    "authors": 16395,
+    "words": 3887339,
+    "errors": 1019,
+    "sum_n2": 8024595543,
+    "sum_ne": 1932065,
+    "sum_e2": 3933
+   },
+   "project": {
+    "authors": 8777,
+    "words": 3709560,
+    "errors": 729,
+    "sum_n2": 16802880256,
+    "sum_ne": 2679734,
+    "sum_e2": 1975
+   }
+  },
+  "2016": {
+   "all": {
+    "authors": 5382,
+    "words": 1571498,
+    "errors": 385,
+    "sum_n2": 4025417684,
+    "sum_ne": 1151172,
+    "sum_e2": 2471
+   },
+   "article_talk": {
+    "authors": 3580,
+    "words": 696867,
+    "errors": 230,
+    "sum_n2": 1261179927,
+    "sum_ne": 791847,
+    "sum_e2": 2174
+   },
+   "project": {
+    "authors": 2509,
+    "words": 874631,
+    "errors": 155,
+    "sum_n2": 2280758041,
+    "sum_ne": 284860,
+    "sum_e2": 253
+   }
+  },
+  "2017": {
+   "all": {
+    "authors": 5221,
+    "words": 1096090,
+    "errors": 272,
+    "sum_n2": 1445343422,
+    "sum_ne": 339213,
+    "sum_e2": 710
+   },
+   "article_talk": {
+    "authors": 3599,
+    "words": 573443,
+    "errors": 148,
+    "sum_n2": 564166609,
+    "sum_ne": 129897,
+    "sum_e2": 376
+   },
+   "project": {
+    "authors": 2234,
+    "words": 522647,
+    "errors": 124,
+    "sum_n2": 632125545,
+    "sum_ne": 160559,
+    "sum_e2": 280
+   }
+  },
+  "2018": {
+   "all": {
+    "authors": 4934,
+    "words": 1250722,
+    "errors": 294,
+    "sum_n2": 1981898082,
+    "sum_ne": 328704,
+    "sum_e2": 526
+   },
+   "article_talk": {
+    "authors": 3366,
+    "words": 651334,
+    "errors": 161,
+    "sum_n2": 896876436,
+    "sum_ne": 131352,
+    "sum_e2": 255
+   },
+   "project": {
+    "authors": 2231,
+    "words": 599388,
+    "errors": 133,
+    "sum_n2": 791844886,
+    "sum_ne": 151310,
+    "sum_e2": 251
+   }
+  },
+  "2019": {
+   "all": {
+    "authors": 4484,
+    "words": 1016690,
+    "errors": 247,
+    "sum_n2": 1663210382,
+    "sum_ne": 395664,
+    "sum_e2": 613
+   },
+   "article_talk": {
+    "authors": 3164,
+    "words": 553661,
+    "errors": 141,
+    "sum_n2": 679153221,
+    "sum_ne": 113606,
+    "sum_e2": 261
+   },
+   "project": {
+    "authors": 1803,
+    "words": 463029,
+    "errors": 106,
+    "sum_n2": 823941485,
+    "sum_ne": 251312,
+    "sum_e2": 346
+   }
+  },
+  "2020": {
+   "all": {
+    "authors": 5420,
+    "words": 1395701,
+    "errors": 298,
+    "sum_n2": 2832660337,
+    "sum_ne": 422883,
+    "sum_e2": 622
+   },
+   "article_talk": {
+    "authors": 3732,
+    "words": 701592,
+    "errors": 193,
+    "sum_n2": 856520382,
+    "sum_ne": 195802,
+    "sum_e2": 427
+   },
+   "project": {
+    "authors": 2342,
+    "words": 694109,
+    "errors": 105,
+    "sum_n2": 1682196711,
+    "sum_ne": 184703,
+    "sum_e2": 171
+   }
+  },
+  "2021": {
+   "all": {
+    "authors": 5466,
+    "words": 1266198,
+    "errors": 252,
+    "sum_n2": 1866823602,
+    "sum_ne": 254780,
+    "sum_e2": 468
+   },
+   "article_talk": {
+    "authors": 3828,
+    "words": 710442,
+    "errors": 146,
+    "sum_n2": 916476902,
+    "sum_ne": 138402,
+    "sum_e2": 270
+   },
+   "project": {
+    "authors": 2312,
+    "words": 555756,
+    "errors": 106,
+    "sum_n2": 725467592,
+    "sum_ne": 92740,
+    "sum_e2": 190
+   }
+  },
+  "2022": {
+   "all": {
+    "authors": 5536,
+    "words": 1011593,
+    "errors": 198,
+    "sum_n2": 1275813783,
+    "sum_ne": 257478,
+    "sum_e2": 412
+   },
+   "article_talk": {
+    "authors": 4225,
+    "words": 627007,
+    "errors": 146,
+    "sum_n2": 759504163,
+    "sum_ne": 217603,
+    "sum_e2": 342
+   },
+   "project": {
+    "authors": 1849,
+    "words": 384586,
+    "errors": 52,
+    "sum_n2": 389847674,
+    "sum_ne": 27702,
+    "sum_e2": 64
+   }
+  },
+  "2023": {
+   "all": {
+    "authors": 7308,
+    "words": 1305680,
+    "errors": 313,
+    "sum_n2": 1919974942,
+    "sum_ne": 331275,
+    "sum_e2": 723
+   },
+   "article_talk": {
+    "authors": 4988,
+    "words": 796465,
+    "errors": 225,
+    "sum_n2": 1111924327,
+    "sum_ne": 228476,
+    "sum_e2": 575
+   },
+   "project": {
+    "authors": 3071,
+    "words": 509215,
+    "errors": 88,
+    "sum_n2": 551746675,
+    "sum_ne": 71784,
+    "sum_e2": 142
+   }
+  },
+  "2024": {
+   "all": {
+    "authors": 5637,
+    "words": 954094,
+    "errors": 185,
+    "sum_n2": 1000303476,
+    "sum_ne": 165355,
+    "sum_e2": 337
+   },
+   "article_talk": {
+    "authors": 4447,
+    "words": 584335,
+    "errors": 149,
+    "sum_n2": 448497729,
+    "sum_ne": 125075,
+    "sum_e2": 259
+   },
+   "project": {
+    "authors": 1793,
+    "words": 369759,
+    "errors": 36,
+    "sum_n2": 443215829,
+    "sum_ne": 24513,
+    "sum_e2": 74
+   }
+  },
+  "2025": {
+   "all": {
+    "authors": 5917,
+    "words": 1178930,
+    "errors": 279,
+    "sum_n2": 1591122266,
+    "sum_ne": 325272,
+    "sum_e2": 585
+   },
+   "article_talk": {
+    "authors": 4079,
+    "words": 606840,
+    "errors": 146,
+    "sum_n2": 594217828,
+    "sum_ne": 129155,
+    "sum_e2": 240
+   },
+   "project": {
+    "authors": 2427,
+    "words": 572090,
+    "errors": 133,
+    "sum_n2": 789800286,
+    "sum_ne": 155776,
+    "sum_e2": 317
+   }
+  },
+  "2026": {
+   "all": {
+    "authors": 4776,
+    "words": 1126636,
+    "errors": 221,
+    "sum_n2": 5749642016,
+    "sum_ne": 1122486,
+    "sum_e2": 591
+   },
+   "article_talk": {
+    "authors": 3377,
+    "words": 582310,
+    "errors": 129,
+    "sum_n2": 3093563334,
+    "sum_ne": 695437,
+    "sum_e2": 407
+   },
+   "project": {
+    "authors": 2000,
+    "words": 544326,
+    "errors": 92,
+    "sum_n2": 1008280052,
+    "sum_ne": 131743,
+    "sum_e2": 130
+   }
+  }
+ },
+ "github_fresh_sample": {
+  "2021": {
+   "issues": 1449,
+   "words": 88303,
+   "errors": 31,
+   "issues_with_long_dash": 3,
+   "issues_with_open_ai_signature": 0
+  },
+  "2025": {
+   "issues": 1384,
+   "words": 93094,
+   "errors": 21,
+   "issues_with_long_dash": 18,
+   "issues_with_open_ai_signature": 1
+  },
+  "2026": {
+   "issues": 2842,
+   "words": 478300,
+   "errors": 11,
+   "issues_with_long_dash": 665,
+   "issues_with_open_ai_signature": 56
+  }
+ }
+}

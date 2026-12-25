@@ -1,0 +1,499 @@
+[
+ {
+  "slice": 0,
+  "file": "enwiki-2026-12-01-p10p1102213.xml.bz2",
+  "start": 542068900,
+  "bytes": 10000000,
+  "sha256": "f30e872baa1a035690ba67af62d8fd27a36d46ef0df682a2b3d55eeeec82de24"
+ },
+ {
+  "slice": 1,
+  "file": "enwiki-2026-12-01-p10p1102213.xml.bz2",
+  "start": 811885464,
+  "bytes": 10000000,
+  "sha256": "5082f97bda73322df6f70ea7d1419b35ab0f6f2af70c06b07adda791a9b00864"
+ },
+ {
+  "slice": 2,
+  "file": "enwiki-2026-12-01-p10p1102213.xml.bz2",
+  "start": 1877286877,
+  "bytes": 10000000,
+  "sha256": "4da19cb4900c5c34c1915da74f5d7ebb352411d3452b01a41b04fbba4bc78254"
+ },
+ {
+  "slice": 3,
+  "file": "enwiki-2026-12-01-p10p1102213.xml.bz2",
+  "start": 2412264528,
+  "bytes": 10000000,
+  "sha256": "75634238306043ed64ecbbabbd7fcab2325fae7ecf94fef5de1210e988d0fae3"
+ },
+ {
+  "slice": 4,
+  "file": "enwiki-2026-12-01-p1102214p3832378.xml.bz2",
+  "start": 467764290,
+  "bytes": 10000000,
+  "sha256": "11ecc186842eac51e2142ca2a096dc935aa69403549e8e7c87a2571ca9ddaea7"
+ },
+ {
+  "slice": 5,
+  "file": "enwiki-2026-12-01-p1102214p3832378.xml.bz2",
+  "start": 772305812,
+  "bytes": 10000000,
+  "sha256": "098bb6584c9d3aff233b0f551693975760aa56d944a03c49fae41ebb71f9954b"
+ },
+ {
+  "slice": 6,
+  "file": "enwiki-2026-12-01-p1102214p3832378.xml.bz2",
+  "start": 1902234070,
+  "bytes": 10000000,
+  "sha256": "4660157941b395006815460d6dc6b1ac10e4995cf289cca93b9fd3c27151d018"
+ },
+ {
+  "slice": 7,
+  "file": "enwiki-2026-12-01-p1102214p3832378.xml.bz2",
+  "start": 2366877102,
+  "bytes": 10000000,
+  "sha256": "f0fec521faee572e3c518ad901f0b266442e08d824849fdf474db4c6b70f6d7c"
+ },
+ {
+  "slice": 8,
+  "file": "enwiki-2026-12-01-p3832380p7905060.xml.bz2",
+  "start": 424445760,
+  "bytes": 10000000,
+  "sha256": "852636495cb7ea6f8391c9628d6dffb96c27ec90478a2126bdc06ec1664878e4"
+ },
+ {
+  "slice": 9,
+  "file": "enwiki-2026-12-01-p3832380p7905060.xml.bz2",
+  "start": 571493702,
+  "bytes": 10000000,
+  "sha256": "bab944fe2ad93deeecaf8013813a289da1cf12dc3d6ac002e35474822edd3eb6"
+ },
+ {
+  "slice": 10,
+  "file": "enwiki-2026-12-01-p3832380p7905060.xml.bz2",
+  "start": 1142877179,
+  "bytes": 10000000,
+  "sha256": "973e64654d4135ff8facc269e45a9c2c1438efc5e87d546605c97fdd8a464594"
+ },
+ {
+  "slice": 11,
+  "file": "enwiki-2026-12-01-p3832380p7905060.xml.bz2",
+  "start": 2416036572,
+  "bytes": 10000000,
+  "sha256": "5a473ae3e093bef0b3a3bd571cdea460ebdce2af4e9cbe349ac5007f9e61a5a8"
+ },
+ {
+  "slice": 12,
+  "file": "enwiki-2026-12-01-p7905061p12941274.xml.bz2",
+  "start": 105769314,
+  "bytes": 10000000,
+  "sha256": "2eb93ba65079df9e83b753caf8cc0d41f2040f60a41420548160054c8a3c1685"
+ },
+ {
+  "slice": 13,
+  "file": "enwiki-2026-12-01-p7905061p12941274.xml.bz2",
+  "start": 937172543,
+  "bytes": 10000000,
+  "sha256": "2ee637a295e8561e062cd2f01e63f3bcb6a5c038e954e48142146110eb683629"
+ },
+ {
+  "slice": 14,
+  "file": "enwiki-2026-12-01-p7905061p12941274.xml.bz2",
+  "start": 1080093164,
+  "bytes": 10000000,
+  "sha256": "9ef8153e0658783264bc3e266f452108dcf84bc644757fd4f20d84c78ea2d249"
+ },
+ {
+  "slice": 15,
+  "file": "enwiki-2026-12-01-p7905061p12941274.xml.bz2",
+  "start": 1987243772,
+  "bytes": 10000000,
+  "sha256": "6fa9722c868f1244ea3bbe0328d69a68d728e02ece546ef6da872e1b6f61df7f"
+ },
+ {
+  "slice": 16,
+  "file": "enwiki-2026-12-01-p12941275p18373277.xml.bz2",
+  "start": 276643555,
+  "bytes": 10000000,
+  "sha256": "b74a910975ffa1b6f6a88a0b27b1cb75166cc6d1232e6b578e2f7bdc94ea29a3"
+ },
+ {
+  "slice": 17,
+  "file": "enwiki-2026-12-01-p12941275p18373277.xml.bz2",
+  "start": 1015105797,
+  "bytes": 10000000,
+  "sha256": "18e58f629f2489fd88ff36fc0db4b0f053b64317b093d142348185e508c135cc"
+ },
+ {
+  "slice": 18,
+  "file": "enwiki-2026-12-01-p12941275p18373277.xml.bz2",
+  "start": 1154895641,
+  "bytes": 10000000,
+  "sha256": "420dc692d810c037ea83dc0ee886a06b5ec8736e39372060a17b32e7864e1929"
+ },
+ {
+  "slice": 19,
+  "file": "enwiki-2026-12-01-p12941275p18373277.xml.bz2",
+  "start": 1721441407,
+  "bytes": 10000000,
+  "sha256": "de11cbb9ad8b1ad6570a9293cda2025d4f4fd77de2741fd21dc5d23289e536dd"
+ },
+ {
+  "slice": 20,
+  "file": "enwiki-2026-12-01-p18373278p23592109.xml.bz2",
+  "start": 385682527,
+  "bytes": 10000000,
+  "sha256": "d6279deeda8966b9a956628e0189bc2c20f79056de276b174b73120498dbb4eb"
+ },
+ {
+  "slice": 21,
+  "file": "enwiki-2026-12-01-p18373278p23592109.xml.bz2",
+  "start": 651646597,
+  "bytes": 10000000,
+  "sha256": "e0371717c2b0a2fd6f10c5ac83548c44ceb837fdda595ad8c3b9afe29faff15c"
+ },
+ {
+  "slice": 22,
+  "file": "enwiki-2026-12-01-p18373278p23592109.xml.bz2",
+  "start": 1697179553,
+  "bytes": 10000000,
+  "sha256": "c7557f3f21a0e9078720daf98a027928dc6ee28afcd072e800d42ef15c668c80"
+ },
+ {
+  "slice": 23,
+  "file": "enwiki-2026-12-01-p18373278p23592109.xml.bz2",
+  "start": 1972511572,
+  "bytes": 10000000,
+  "sha256": "c7258130616b1449b14384858fafee90980607f3d5e70c3d549d974b090f26cf"
+ },
+ {
+  "slice": 24,
+  "file": "enwiki-2026-12-01-p18373278p23592109.xml.bz2",
+  "start": 2529021840,
+  "bytes": 10000000,
+  "sha256": "9c8fc674f01795e631603fa3abaf2a2799afe458b58242da53c34266cbd0f397"
+ },
+ {
+  "slice": 25,
+  "file": "enwiki-2026-12-01-p23592110p28481906.xml.bz2",
+  "start": 1144942247,
+  "bytes": 10000000,
+  "sha256": "90406b0a18c55e6e571487ef97a135d86f1239058059a0f9a42c7ebfc92a2863"
+ },
+ {
+  "slice": 26,
+  "file": "enwiki-2026-12-01-p23592110p28481906.xml.bz2",
+  "start": 1696166316,
+  "bytes": 10000000,
+  "sha256": "94a23e6be0a68ea86b91262e73829c519f1449dcb57c476d58266f4efb08b54c"
+ },
+ {
+  "slice": 27,
+  "file": "enwiki-2026-12-01-p23592110p28481906.xml.bz2",
+  "start": 2185786893,
+  "bytes": 10000000,
+  "sha256": "2c75f9586a8acbb8f3cfbf14cbae5424894c9a3d9ec8699f4f9123d5463428fb"
+ },
+ {
+  "slice": 28,
+  "file": "enwiki-2026-12-01-p28481907p33634254.xml.bz2",
+  "start": 218255931,
+  "bytes": 10000000,
+  "sha256": "3e60760b684333e1711b72bb5fee15aff2073b057dc3b619590a025862876dca"
+ },
+ {
+  "slice": 29,
+  "file": "enwiki-2026-12-01-p28481907p33634254.xml.bz2",
+  "start": 1236686042,
+  "bytes": 10000000,
+  "sha256": "6061b26d416ca1da906199e69e50f5553c11d8855348efd3a9a5c018d1c1bcf4"
+ },
+ {
+  "slice": 30,
+  "file": "enwiki-2026-12-01-p28481907p33634254.xml.bz2",
+  "start": 1960797138,
+  "bytes": 10000000,
+  "sha256": "aeb046e5a09f257ccffc3ef88a77d102d740e022cedaa5102c3c1e4672c70d8a"
+ },
+ {
+  "slice": 31,
+  "file": "enwiki-2026-12-01-p28481907p33634254.xml.bz2",
+  "start": 2390207634,
+  "bytes": 10000000,
+  "sha256": "011f7e84c953a21a6c0f8dca605db9bb7f3050a4be2e260fe02f64c6e7e6f074"
+ },
+ {
+  "slice": 32,
+  "file": "enwiki-2026-12-01-p33634255p38672290.xml.bz2",
+  "start": 228330227,
+  "bytes": 10000000,
+  "sha256": "3938b0a5505aadfc71a6e6ac74654f449f84da9fcb4ea9a4d08a498cd3410423"
+ },
+ {
+  "slice": 33,
+  "file": "enwiki-2026-12-01-p33634255p38672290.xml.bz2",
+  "start": 1420646361,
+  "bytes": 10000000,
+  "sha256": "e156587b4f455a1f43d0da1f8e4caebb254143912c42e9fb0de13fb3451d97b2"
+ },
+ {
+  "slice": 34,
+  "file": "enwiki-2026-12-01-p33634255p38672290.xml.bz2",
+  "start": 1970189122,
+  "bytes": 10000000,
+  "sha256": "08bf4ef98741e8b7450b1ce2c04c4fb3f03e31f33802e2514eb4f3cacbf43f85"
+ },
+ {
+  "slice": 35,
+  "file": "enwiki-2026-12-01-p38672291p43369681.xml.bz2",
+  "start": 172067456,
+  "bytes": 10000000,
+  "sha256": "37cc7a8b43ae20116c7d80b0e2e984dbfa535a6a7f781f84170235ddfacce180"
+ },
+ {
+  "slice": 36,
+  "file": "enwiki-2026-12-01-p38672291p43369681.xml.bz2",
+  "start": 817691611,
+  "bytes": 10000000,
+  "sha256": "417a62560fc2b0b454b271c4e00c8b25d87cb8a32e047b3df098b64085a8014b"
+ },
+ {
+  "slice": 37,
+  "file": "enwiki-2026-12-01-p38672291p43369681.xml.bz2",
+  "start": 1020371347,
+  "bytes": 10000000,
+  "sha256": "78d260f4723e6f72b0cf584eb5ed5bea3656bd41f05f1b59c95942c3791f182d"
+ },
+ {
+  "slice": 38,
+  "file": "enwiki-2026-12-01-p38672291p43369681.xml.bz2",
+  "start": 1863838253,
+  "bytes": 10000000,
+  "sha256": "d33f33d845147654c3ab37312f45ca69b7c73124ff8dc759e7241b97078a9c9d"
+ },
+ {
+  "slice": 39,
+  "file": "enwiki-2026-12-01-p43369682p48102771.xml.bz2",
+  "start": 328187990,
+  "bytes": 10000000,
+  "sha256": "f92fb222425397f6432889fabecdf0834963851b5932a413951444627992ec0e"
+ },
+ {
+  "slice": 40,
+  "file": "enwiki-2026-12-01-p43369682p48102771.xml.bz2",
+  "start": 1217851649,
+  "bytes": 10000000,
+  "sha256": "d24bab1f2a26c00bf5f2b858bb6bac2451dc3d9f8685999870107b8fc115d123"
+ },
+ {
+  "slice": 41,
+  "file": "enwiki-2026-12-01-p43369682p48102771.xml.bz2",
+  "start": 1283081361,
+  "bytes": 10000000,
+  "sha256": "5a8739195c6a6960c181a60b93bce11338bddf216576c1de7ec9fa4babe25574"
+ },
+ {
+  "slice": 42,
+  "file": "enwiki-2026-12-01-p48102772p53292889.xml.bz2",
+  "start": 143714915,
+  "bytes": 10000000,
+  "sha256": "9f958a5b2ddac136373cc3211fd475d3f4be2d18dd5cd65aa7b9fe0ebd6ecdf0"
+ },
+ {
+  "slice": 43,
+  "file": "enwiki-2026-12-01-p48102772p53292889.xml.bz2",
+  "start": 543602480,
+  "bytes": 10000000,
+  "sha256": "588afce90aadc4806375399073ce2abc3ee3a5d75840618bfa9d476500d77b46"
+ },
+ {
+  "slice": 44,
+  "file": "enwiki-2026-12-01-p48102772p53292889.xml.bz2",
+  "start": 1188809606,
+  "bytes": 10000000,
+  "sha256": "5e773932397aac7a3a052968b3c30a93b0cb2e679591a32bc3fba0a331c4c1e0"
+ },
+ {
+  "slice": 45,
+  "file": "enwiki-2026-12-01-p48102772p53292889.xml.bz2",
+  "start": 1922670473,
+  "bytes": 10000000,
+  "sha256": "a62422e346463a7e413a33dc40b66ba518a707ebc433f781d46adba89f71819a"
+ },
+ {
+  "slice": 46,
+  "file": "enwiki-2026-12-01-p53292890p58025250.xml.bz2",
+  "start": 192048256,
+  "bytes": 10000000,
+  "sha256": "151ce4b5543753e4c024e8439720dd0fd1def2961fab525fdd59ef5af75dcbfa"
+ },
+ {
+  "slice": 47,
+  "file": "enwiki-2026-12-01-p53292890p58025250.xml.bz2",
+  "start": 988522363,
+  "bytes": 10000000,
+  "sha256": "eb09cc16b78f681a328350f3a9ed078dd2f2e3db16e987182abc981f35b626a2"
+ },
+ {
+  "slice": 48,
+  "file": "enwiki-2026-12-01-p53292890p58025250.xml.bz2",
+  "start": 1458550239,
+  "bytes": 10000000,
+  "sha256": "9c255ad541916049f9d5498f90b3621be90f2304ae08b4acfced0195d780f42f"
+ },
+ {
+  "slice": 49,
+  "file": "enwiki-2026-12-01-p53292890p58025250.xml.bz2",
+  "start": 2227127673,
+  "bytes": 10000000,
+  "sha256": "c0e33c1ddc927116217c207a0e2459f4b43c9f5843ccf549e9031d3fbb736b84"
+ },
+ {
+  "slice": 50,
+  "file": "enwiki-2026-12-01-p58025251p62720889.xml.bz2",
+  "start": 414609057,
+  "bytes": 10000000,
+  "sha256": "0fdbf6da2a5a8005f65616c948055031841c337f2d4d3fb97cfc7b86a257a17a"
+ },
+ {
+  "slice": 51,
+  "file": "enwiki-2026-12-01-p58025251p62720889.xml.bz2",
+  "start": 1333776682,
+  "bytes": 10000000,
+  "sha256": "4105c4159d9dc2cd22fe84176a8e7c1ab1cd13ee81fcdaf09b49614244a3b29a"
+ },
+ {
+  "slice": 52,
+  "file": "enwiki-2026-12-01-p58025251p62720889.xml.bz2",
+  "start": 2219606671,
+  "bytes": 10000000,
+  "sha256": "a9ab441db108219e1850ce27a5ed0c5229fefdf2bc71ec11325442b3fc0f5927"
+ },
+ {
+  "slice": 53,
+  "file": "enwiki-2026-12-01-p62720890p67031717.xml.bz2",
+  "start": 153181036,
+  "bytes": 10000000,
+  "sha256": "c922e63227dc7183eae4a0705db04c91879e8e90914a1ed90f1537bfcf8993e4"
+ },
+ {
+  "slice": 54,
+  "file": "enwiki-2026-12-01-p62720890p67031717.xml.bz2",
+  "start": 1112016564,
+  "bytes": 10000000,
+  "sha256": "54368aa689ea9a6274a81192345b4a82b09d2095ab995f0665a0717fdd5de824"
+ },
+ {
+  "slice": 55,
+  "file": "enwiki-2026-12-01-p62720890p67031717.xml.bz2",
+  "start": 1318791567,
+  "bytes": 10000000,
+  "sha256": "dd3e1d3604a675ba3adf8a8c8ee092589bb3718a819731617163c13f84eae58e"
+ },
+ {
+  "slice": 56,
+  "file": "enwiki-2026-12-01-p62720890p67031717.xml.bz2",
+  "start": 2257158780,
+  "bytes": 10000000,
+  "sha256": "6d664691a0c91dadebc551a9100bf324380ba5987f3a9513f57f65faa5095250"
+ },
+ {
+  "slice": 57,
+  "file": "enwiki-2026-12-01-p67031718p71185117.xml.bz2",
+  "start": 407449589,
+  "bytes": 10000000,
+  "sha256": "e69d83b5c3b8f705caa9f299b05bc80bd77d729681f816b54997378830672822"
+ },
+ {
+  "slice": 58,
+  "file": "enwiki-2026-12-01-p67031718p71185117.xml.bz2",
+  "start": 1232743011,
+  "bytes": 10000000,
+  "sha256": "cb8103ded03de9ec52a61f4b6b0d967920721c9abfa5e46921a75e722e01ec78"
+ },
+ {
+  "slice": 59,
+  "file": "enwiki-2026-12-01-p67031718p71185117.xml.bz2",
+  "start": 2046541014,
+  "bytes": 10000000,
+  "sha256": "935d24eb07bbe1c380e8322257fa1087f845b9e6f307c8a5156f4b05b8fc332e"
+ },
+ {
+  "slice": 60,
+  "file": "enwiki-2026-12-01-p71185118p75614651.xml.bz2",
+  "start": 505858211,
+  "bytes": 10000000,
+  "sha256": "7bf5d91e42ae935ec9028103af8dce6e641d879c13e46096f4d46b5ce6f0788c"
+ },
+ {
+  "slice": 61,
+  "file": "enwiki-2026-12-01-p71185118p75614651.xml.bz2",
+  "start": 1290544067,
+  "bytes": 10000000,
+  "sha256": "a092a5e2fcba00c77fdfbbda09a24fd216ee50e3cf69f6bbd847addc2861eb4c"
+ },
+ {
+  "slice": 62,
+  "file": "enwiki-2026-12-01-p71185118p75614651.xml.bz2",
+  "start": 1855604408,
+  "bytes": 10000000,
+  "sha256": "1111ebd6fe8e8e2217df826f29fc561c28f210f226c56c1f2adc9657d534fb3a"
+ },
+ {
+  "slice": 63,
+  "file": "enwiki-2026-12-01-p71185118p75614651.xml.bz2",
+  "start": 2013180947,
+  "bytes": 10000000,
+  "sha256": "3a44d6c1922c836f9d71cdb34b3281161004b29a7a05d36d266422ea7e7918cd"
+ },
+ {
+  "slice": 64,
+  "file": "enwiki-2026-12-01-p75614652p80087782.xml.bz2",
+  "start": 795911476,
+  "bytes": 10000000,
+  "sha256": "917e20d03593ddce057171cb5244150d54c042f4078313ade8df5ec53c23c598"
+ },
+ {
+  "slice": 65,
+  "file": "enwiki-2026-12-01-p75614652p80087782.xml.bz2",
+  "start": 1227723401,
+  "bytes": 10000000,
+  "sha256": "5a0f081cbc84b59ca8ef4ad62958f39f9cd813defbd0d2e0951b815f9d05e06e"
+ },
+ {
+  "slice": 66,
+  "file": "enwiki-2026-12-01-p75614652p80087782.xml.bz2",
+  "start": 1739473463,
+  "bytes": 10000000,
+  "sha256": "22489d70bf7722378a0f757699b4d6a96bd725e1bd95ddaa8e6d39ebdf9c7a1d"
+ },
+ {
+  "slice": 67,
+  "file": "enwiki-2026-12-01-p80087783p84699692.xml.bz2",
+  "start": 351070239,
+  "bytes": 10000000,
+  "sha256": "897b53c100ff0e861cd2b124c25ffb37e8362819a36c1510549d1e7779848681"
+ },
+ {
+  "slice": 68,
+  "file": "enwiki-2026-12-01-p80087783p84699692.xml.bz2",
+  "start": 1166613110,
+  "bytes": 10000000,
+  "sha256": "36617ca092b0cc7d3e82165434b085ae1d800d5064b74d639d6adbc169434ac9"
+ },
+ {
+  "slice": 69,
+  "file": "enwiki-2026-12-01-p80087783p84699692.xml.bz2",
+  "start": 1465596793,
+  "bytes": 10000000,
+  "sha256": "1ec19cd679a87bdf5e46cb45d0b20fc67935b9845001d8c3fdbe822ba20ea711"
+ },
+ {
+  "slice": 70,
+  "file": "enwiki-2026-12-01-p80087783p84699692.xml.bz2",
+  "start": 1968529216,
+  "bytes": 10000000,
+  "sha256": "4a125c1e5244ecd2363fd7de01979fc241ad6eb86d2e33969f1b02b98c0ebe7d"
+ }
+]

@@ -1,0 +1,22 @@
+pools 1366484 725507
+true 0.04 misspellings 0.04 +-0.04 words 0.07
+true 0.08 misspellings 0.05 +-0.05 words 0.11
+true 0.12 misspellings 0.10 +-0.07 words 0.17
+true 0.16 misspellings 0.16 +-0.08 words 0.21
+true 0.21 misspellings 0.19 +-0.09 words 0.25
+true 0.29 misspellings 0.27 +-0.11 words 0.34
+true 0.33 misspellings 0.33 +-0.12 words 0.37
+true 0.39 misspellings 0.46 +-0.15 words 0.44
+true 0.42 misspellings 0.56 +-0.15 words 0.48
+true 0.48 misspellings 0.51 +-0.15 words 0.53
+true 0.54 misspellings 0.49 +-0.14 words 0.58
+true 0.58 misspellings 0.56 +-0.16 words 0.62
+true 0.61 misspellings 0.67 +-0.17 words 0.66
+true 0.66 misspellings 0.60 +-0.16 words 0.69
+true 0.74 misspellings 0.71 +-0.18 words 0.77
+true 0.75 misspellings 0.88 +-0.20 words 0.77
+true 0.84 misspellings 0.93 +-0.21 words 0.85
+true 0.89 misspellings 0.86 +-0.19 words 0.90
+true 0.94 misspellings 0.99 +-0.21 words 0.94
+true 0.96 misspellings 0.87 +-0.19 words 0.96
+mean abs error: misspellings 4.7, word mix 3.3; mean gap 5.9, over 15 points: 0 of 20

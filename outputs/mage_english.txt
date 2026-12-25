@@ -1,0 +1,16 @@
+human all domains per M 149
+GPT own text 581521 0 per M 0.0
+GPT after human start 304160 3 per M 9.9
+other models 4256558 156 per M 36.6
+gpt_neox 65016 19 per M 292 [('happend', 2), ('alot', 2), ('wtih', 2), ('fidn', 1)]
+flan_t5_base 9355 2 per M 214 [('acustom', 1), ('alot', 1)]
+opt_13b 136903 29 per M 212 [('alot', 5), ('inspite', 3), ('nowdays', 2), ('harrassment', 1)]
+gpt_j 331472 20 per M 60 [('alot', 7), ('portugues', 2), ('littel', 1), ('diety', 1)]
+opt_iml_30b 151682 8 per M 53 [('alot', 2), ('interchangably', 1), ('broady', 1), ('insistance', 1)]
+t0_3b 19458 1 per M 51 [('thier', 1)]
+flan_t5_xxl 39250 2 per M 51 [('alot', 1), ('initation', 1)]
+opt_2.7b 205717 9 per M 44 [('alot', 1), ('themselfs', 1), ('becuase', 1), ('layed', 1)]
+opt_6.7b 191911 7 per M 36 [('succesful', 1), ('alot', 1), ('helment', 1), ('aircrafts', 1)]
+opt_30b 165833 6 per M 36 [('alot', 2), ('disasterous', 1), ('essentialy', 1), ('wiht', 1)]
+opt_350m 239601 8 per M 33 [('alot', 2), ('probaly', 1), ('millenium', 1), ('malcom', 1)]
+13B 371690 12 per M 32 [('planed', 3), ('publically', 1), ('saftey', 1), ('managment', 1)]

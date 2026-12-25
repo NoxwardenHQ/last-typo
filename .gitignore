@@ -1,0 +1,12 @@
+# raw and intermediate data hold other people's words or hashed names
+/hn/
+/gh/
+/wiki/
+/out/
+/mix/
+/bag/
+/edit/
+/dl/
+/lists/kinds.json
+/lists/train_counts.json
+__pycache__/

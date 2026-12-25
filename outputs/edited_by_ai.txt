@@ -1,0 +1,7 @@
+before: texts 120 errors 127
+haiku fix texts 120 errors left 0 of 127 = 0% new 0 | human words kept 97% words 7934 -> 7945 untouched texts 0 left: []
+sonnet fix texts 120 errors left 0 of 127 = 0% new 0 | human words kept 97% words 7934 -> 7954 untouched texts 0 left: []
+opus fix texts 120 errors left 1 of 127 = 1% new 0 | human words kept 97% words 7934 -> 7962 untouched texts 1 left: [('aircrafts', 1)]
+haiku polish texts 120 errors left 1 of 127 = 1% new 0 | human words kept 94% words 7934 -> 8001 untouched texts 0 left: [('aircrafts', 1)]
+sonnet polish texts 120 errors left 1 of 127 = 1% new 0 | human words kept 92% words 7934 -> 8102 untouched texts 0 left: [('aircrafts', 1)]
+opus polish texts 120 errors left 1 of 127 = 1% new 0 | human words kept 91% words 7934 -> 7989 untouched texts 0 left: [('aircrafts', 1)]
